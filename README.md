@@ -107,7 +107,15 @@ audit_hook=...)`. The audit contract does not include generated credentials.
 
 ## Development
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and
+[DEVELOPER.md](DEVELOPER.md) for local setup, running the app, and tests.
+
 ```bash
 poetry install
 poetry run pytest
 ```
+
+## Security
+
+Please report suspected vulnerabilities privately according to the
+[security policy](SECURITY.md).

@@ -1,3 +1,13 @@
+## v0.1.1 2026-12-09
+
+### Added
+
+- add initial changelog for version 0.1.0
+
+### Changed
+
+- Merge pull request #2 from taj54/main
+
 # Changelog
 
 ## v0.1.0 2026-12-10

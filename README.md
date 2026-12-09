@@ -1,5 +1,39 @@
 # interactive-video-labs-flask
 
+<p align="center">
+  <img src="https://interactive-video-labs.github.io/assets/logo.svg" width="200" alt="Interactive Video Labs Logo" />
+</p>
+
+<p align="center">
+  <a href="https://pypi.org/project/interactive-video-labs-flask/">
+    <img src="https://img.shields.io/pypi/v/interactive-video-labs-flask" alt="PyPI Version" />
+  </a>
+  <a href="https://pypi.org/project/interactive-video-labs-flask/">
+    <img src="https://img.shields.io/pypi/l/interactive-video-labs-flask" alt="PyPI License" />
+  </a>
+  <a href="https://pypi.org/project/interactive-video-labs-flask/">
+    <img src="https://img.shields.io/pypi/dm/interactive-video-labs-flask" alt="PyPI Downloads" />
+  </a>
+  <a href="https://github.com/interactive-video-labs/interactive-video-labs-flask/actions/workflows/test.yml">
+    <img src="https://github.com/interactive-video-labs/interactive-video-labs-flask/actions/workflows/test.yml/badge.svg" alt="Build Status" />
+  </a>
+  <a href="CODE_OF_CONDUCT.md">
+    <img src="https://img.shields.io/badge/code_of_conduct-enforced-blue.svg" alt="Code of Conduct Enforced" />
+  </a>
+  <a href="SECURITY.md">
+    <img src="https://img.shields.io/badge/security-policy-blue.svg" alt="Security Policy" />
+  </a>
+  <a href="https://github.com/interactive-video-labs/interactive-video-labs-flask/stargazers">
+    <img src="https://img.shields.io/github/stars/interactive-video-labs/interactive-video-labs-flask?style=social" alt="GitHub Stars" />
+  </a>
+  <a href="https://github.com/interactive-video-labs/interactive-video-labs-flask/issues">
+    <img src="https://img.shields.io/github/issues/interactive-video-labs/interactive-video-labs-flask" alt="Open Issues" />
+  </a>
+  <a href="https://github.com/interactive-video-labs/interactive-video-labs-flask/commits">
+    <img src="https://img.shields.io/github/last-commit/interactive-video-labs/interactive-video-labs-flask" alt="Last Commit" />
+  </a>
+</p>
+
 Flask adapter for [`interactive-video-labs-core`](https://pypi.org/project/interactive-video-labs-core/).
 
 This package provides a Flask application factory for saving viewer decisions,

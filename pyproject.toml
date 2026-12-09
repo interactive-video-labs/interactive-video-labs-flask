@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "interactive-video-labs-flask"
-version = "0.1.1"
+version = "0.1.2"
 description = "Flask adapter for interactive-video-labs-core"
 authors = ["Taj <tajulislamj200@gmail.com>"]
 readme = "README.md"

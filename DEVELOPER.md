@@ -67,6 +67,10 @@ poetry build
 The `.github/workflows/test.yml` workflow runs the test suite on pushes and
 pull requests targeting `main`, using Python 3.10 through 3.13.
 `.github/dependabot.yml` checks Python dependencies and GitHub Actions weekly.
+The `.github/workflows/publish.yml` workflow tests and builds the package before
+publishing to PyPI when a GitHub release is published. Configure PyPI trusted
+publishing for this repository with the `pypi` environment. Manual dispatch
+publishes the current project version.
 
 ## Package Layout
 

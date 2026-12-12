@@ -1,3 +1,13 @@
+## v0.1.3 2026-12-12
+
+### Changed
+
+- Merge pull request #5 from taj54/main
+
+### Fixed
+
+- update logo image source in README.md
+
 ## v0.1.2 2026-12-09
 
 ## v0.1.1 2026-12-09

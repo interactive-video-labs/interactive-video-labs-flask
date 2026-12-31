@@ -65,7 +65,7 @@ app = create_app("sqlite+aiosqlite:///./interactive_video.db")
 Run the app with a Flask-compatible WSGI server:
 
 ```bash
-flask --app 'interactive_video_labs_flask:create_app' run
+poetry run ivlabs-server
 ```
 
 The app creates the core ORM tables on the first request. Use a persistent
@@ -137,7 +137,14 @@ HTTP `422`. Signer and audit-hook failures are not suppressed.
 
 Implement `AbstractStreamTokenAuditHook` to persist successful `issued` and
 `refreshed` events, and pass its instance to `create_blueprint(...,
-audit_hook=...)`. The audit contract does not include generated credentials.
+audit_hook=...)`. The audit contract excludes generated credentials, fallback
+URLs, and `failed_url`.
+
+`StreamTokenPayload` also accepts optional refresh/failover fields (`reason`,
+`failedUrl`/`failed_url`, `statusCode`/`status_code`, and
+`currentTime`/`current_time`), forwards them to `AbstractStreamSigner`, and
+serializes responses with `by_alias=True` so `expiresAt` (epoch ms) and
+`fallbackUrls` (`{ id, url, expiresAt? }`) match `@interactive-video-labs/core`.
 
 ## Development
 

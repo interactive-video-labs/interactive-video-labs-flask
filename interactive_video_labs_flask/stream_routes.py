@@ -2,7 +2,7 @@ import inspect
 from collections.abc import Awaitable, Callable
 
 from flask import Blueprint, Request, jsonify, request
-from pydantic import BaseModel, Field, ValidationError
+from pydantic import AliasChoices, BaseModel, ConfigDict, Field, ValidationError
 
 from interactive_video_backend_core.logic import (
     AbstractStreamSigner,
@@ -13,15 +13,38 @@ from interactive_video_backend_core.logic import (
 )
 from interactive_video_backend_core.models import (
     PlaybackEntitlement,
+    RefreshReason,
     StreamTokenRequest,
 )
 
 
 class StreamTokenPayload(BaseModel):
+    model_config = ConfigDict(populate_by_name=True)
+
     session_id: str
     video_id: str
     segment_id: str | None = None
     ttl_seconds: int = Field(default=300, ge=30, le=900)
+    reason: RefreshReason | None = None
+    failed_url: str | None = Field(
+        default=None,
+        validation_alias=AliasChoices("failed_url", "failedUrl"),
+        serialization_alias="failedUrl",
+        min_length=1,
+    )
+    status_code: int | None = Field(
+        default=None,
+        validation_alias=AliasChoices("status_code", "statusCode"),
+        serialization_alias="statusCode",
+        ge=100,
+        le=599,
+    )
+    current_time: float | None = Field(
+        default=None,
+        validation_alias=AliasChoices("current_time", "currentTime"),
+        serialization_alias="currentTime",
+        ge=0,
+    )
 
 
 EntitlementChecker = Callable[
@@ -55,6 +78,10 @@ def create_blueprint(
             video_id=payload.video_id,
             segment_id=payload.segment_id,
             ttl_seconds=payload.ttl_seconds,
+            reason=payload.reason,
+            failed_url=payload.failed_url,
+            status_code=payload.status_code,
+            current_time=payload.current_time,
         )
         issue = refresh_stream_token if refresh else issue_stream_token
         try:
@@ -68,7 +95,7 @@ def create_blueprint(
             from werkzeug.exceptions import Forbidden
 
             raise Forbidden(description=str(error)) from error
-        return jsonify(result.model_dump(mode="json"))
+        return jsonify(result.model_dump(mode="json", by_alias=True))
 
     @blueprint.post("/stream-token")
     async def issue_token():

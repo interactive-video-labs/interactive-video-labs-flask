@@ -9,10 +9,13 @@ homepage = "https://github.com/interactive-video-labs"
 repository = "https://github.com/interactive-video-labs/interactive-video-labs-flask"
 packages = [{ include = "interactive_video_labs_flask" }]
 
+[tool.poetry.scripts]
+ivlabs-server = "interactive_video_labs_flask.cli:main"
+
 [tool.poetry.dependencies]
 python = "^3.10"
 flask = { version = ">=3.0", extras = ["async"] }
-interactive-video-labs-core = ">=0.3.2"
+interactive-video-labs-core = ">=0.4.0"
 sqlalchemy = ">=2.0"
 aiosqlite = ">=0.20"
 

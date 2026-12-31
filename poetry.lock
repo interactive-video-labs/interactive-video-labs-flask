@@ -236,14 +236,14 @@ files = [
 
 [[package]]
 name = "interactive-video-labs-core"
-version = "0.3.3"
+version = "0.4.0"
 description = "Framework-agnostic Python backend core and storage adapters for syncing interactive video state and decision ledgers"
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "interactive_video_labs_core-0.3.3-py3-none-any.whl", hash = "sha256:193c884356179905fa5675ff2522f4d9f2b1cc885c5c66ef37e975dc23041eb7"},
-    {file = "interactive_video_labs_core-0.3.3.tar.gz", hash = "sha256:961e195f3814982fc848a4fd3f9f5027190cfeef21329220cec5506c9931a747"},
+    {file = "interactive_video_labs_core-0.4.0-py3-none-any.whl", hash = "sha256:89f75503afb8ed29377dd731db1cc3982452a13a69c8e4e7ff0a44307a814652"},
+    {file = "interactive_video_labs_core-0.4.0.tar.gz", hash = "sha256:f180168286f987d69da30225395379d1fea38c721b2b6550f07513140f93cb87"},
 ]
 
 [package.dependencies]
@@ -642,14 +642,14 @@ typing-extensions = ">=4.16.0"
 
 [[package]]
 name = "pygments"
-version = "2.21.0"
+version = "2.21.1"
 description = "Pygments is a syntax highlighting package written in Python."
 optional = false
 python-versions = ">=3.9"
 groups = ["dev"]
 files = [
-    {file = "pygments-2.21.0-py3-none-any.whl", hash = "sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"},
-    {file = "pygments-2.21.0.tar.gz", hash = "sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"},
+    {file = "pygments-2.21.1-py3-none-any.whl", hash = "sha256:25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6"},
+    {file = "pygments-2.21.1.tar.gz", hash = "sha256:53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d"},
 ]
 
 [package.extras]
@@ -901,4 +901,4 @@ watchdog = ["watchdog (>=2.3)"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.10"
-content-hash = "baacb6c58e8b510ad839eb2ac945c79330c20099fa18c9a22817b14babbb37ee"
+content-hash = "0d684d5b6016edf1c907cd9b9435f33d1bb6b8b7f469f7a72842d1ded218725d"
